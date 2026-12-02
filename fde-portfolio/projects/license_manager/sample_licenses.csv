@@ -1,0 +1,7 @@
+user_email,department,license,last_activity_days,monthly_cost_eur
+ana.garcia@example.com,Ventas,Microsoft 365 E3,5,36.00
+luis.martin@example.com,Finanzas,Microsoft 365 E5,95,57.00
+marta.lopez@example.com,IT,Microsoft 365 E3,2,36.00
+pedro.sanchez@example.com,Operaciones,Microsoft 365 E1,130,10.50
+lucia.ruiz@example.com,Ventas,Microsoft 365 E5,45,57.00
+diego.fernandez@example.com,RRHH,Microsoft 365 E1,8,10.50
